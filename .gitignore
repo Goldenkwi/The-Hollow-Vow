@@ -1,0 +1,11 @@
+# Godot
+/.godot/
+/.import/
+/android/
+*.translation
+
+# Hasil ekspor dan berkas lokal
+/build/
+/export_credentials.cfg
+Thumbs.db
+.DS_Store
